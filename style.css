@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #a0a0a0);
+}
+.container {
+    background: white;
+    padding: 30px;
+    width: 380px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+.currency-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.currency-box div {
+    flex: 1;
+}
+
+#swap {
+    padding: 10px;
+    margin-top: 5px;
+    cursor: pointer;
+    border: none;
+    background: #eee;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+#convert {
+    width: 100%;
+    padding: 13px;
+    background: #a0a0a0;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#convert:hover {
+    background: #4c5ed1;
+}
+
+.result {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+    color: green;
+}
+
+

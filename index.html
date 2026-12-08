@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Currency Converter APP 💱</h1>
+
+        <div class="input-box">
+            <label>Enter Amount</label>
+            <input type="number" id="amount" value="100">
+        </div>
+
+        <div class="currency-box">
+            <div>
+                <label>From</label>
+                <select id="from">
+                    <option value="INR">INR - India</option>
+                    <option value="USD">USD - USA</option>
+                    <option value="EUR">EUR - Europe</option>
+                    <option value="GBP">GBP - UK</option>
+                    <option value="JPY">JPY - Japan</option>
+                    <option value="EUR">EUR- Germany</option>
+                    <option value="CNY">CNY- China</option>
+                </select>
+            </div>
+
+            <button id="swap">⇄</button>
+
+            <div>
+                <label>To</label>
+                <select id="to">
+                    <option value="USD">USD - USA</option>
+                    <option value="INR">INR - India</option>
+                    <option value="EUR">EUR - Europe</option>
+                    <option value="GBP">GBP - UK</option>
+                    <option value="JPY">JPY - Japan</option>
+                    <option value="EUR">EUR- Germany</option>
+                    <option value="CNY">CNY- China</option>
+
+                </select>
+            </div>
+        </div>
+
+        <button id="convert">Convert Currency</button>
+
+        <div class="result" id="result">
+            Result will appear here
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+
+
